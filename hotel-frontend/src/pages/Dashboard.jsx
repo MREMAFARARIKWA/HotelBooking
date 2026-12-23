@@ -44,19 +44,19 @@ export default function CustomerDashboard() {
 
             {/* 3 CARDS */}
             <div style={styles.cards}>
-                <div style={styles.card} onClick={() => navigate("/rooms")}>
+                <div style={styles.card} onClick={() => navigate("/rooms?type=SNGLE")}>
                     <div style={{ fontSize: 32 }}>🛏️</div>
                     <h3>Single Rooms</h3>
                     <p>Perfect for solo trips. From R700 / night.</p>
                     <span style={styles.link}>Explore →</span>
                 </div>
-                <div style={styles.card} onClick={() => navigate("/rooms")}>
+                <div style={styles.card} onClick={() => navigate("/rooms?type=DOUBLE")}>
                     <div style={{ fontSize: 32 }}>💑</div>
                     <h3>Double Rooms</h3>
                     <p>Great for couples & friends. From R1100 / night.</p>
                     <span style={styles.link}>Explore →</span>
                 </div>
-                <div style={styles.card} onClick={() => navigate("/rooms")}>
+                <div style={styles.card} onClick={() => navigate("/rooms?type=SUITE")}>
                     <div style={{ fontSize: 32 }}>✨</div>
                     <h3>Luxury Suites</h3>
                     <p>Treat yourself. Balcony, lounge & more. From R2500 / night.</p>
@@ -68,8 +68,8 @@ export default function CustomerDashboard() {
             <div style={styles.banner}>
                 <h3 style={{ margin: 0 }}>Weekend plans? Rooms fill up fast.</h3>
                 <p style={{ margin: "5px 0 15px" }}>Book today and secure your room in under 2 minutes.</p>
-                <button style={styles.bannerBtn} onClick={() => navigate("/rooms")}>
-                    Book Your Stay Now
+                <button style={styles.bannerBtn} onClick={() => navigate("/rooms?type=SUITE")}>
+                    Book Your Stay Nows
                 </button>
             </div>
         </div>
